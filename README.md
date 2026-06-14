@@ -73,7 +73,7 @@ A financial analysis that evaluates the costs versus the benefits of ISO 27001 i
       You can clone the repository using the following command:
    
    ```bash
-   git clone https://github.com/yourusername/ISO-27001-2022-Toolkit.git
+   git clone https://github.com/B8c9Tz/ISO-27001-2022-Toolkit.git
      
 2. **Customize the Templates**: Adapt the templates to your organization’s specific needs.
 3. **Follow the Structure**: Use the provided structure to guide your ISO 27001 implementation process.
@@ -96,4 +96,3 @@ Feel free to submit issues or pull requests if you have suggestions or improveme
 ## Contact
 
 For any questions or further assistance, please reach out to pehanindira@gmail.com.
-# ISO-27001-2022-Toolkit
