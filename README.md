@@ -95,4 +95,4 @@ Feel free to submit issues or pull requests if you have suggestions or improveme
 
 ## Contact
 
-For any questions or further assistance, please reach out to pehanindira@gmail.com.
+For any questions or further assistance, please reach out to chanidupeiris@icloud.com.
